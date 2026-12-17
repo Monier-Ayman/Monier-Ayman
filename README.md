@@ -9,7 +9,7 @@
 ---
 
 ### 🏆 Who I Am
-- 💻 Specialist @ Codeforces  
+- 💻 Expert @ Codeforces  
 - 🎓 CS Student at [Suez Canal University](http://suez.edu.eg/ar/) 
 - 🧠 Algorithm & Problem-Solving Enthusiast  
 - 🔥 ICPC Trainee & Competitive Programmer  
